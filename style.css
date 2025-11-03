@@ -1,0 +1,82 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo da página */
+body {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container do jogo */
+main {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px 40px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #ffeb3b;
+}
+
+/* Mensagem inicial e dicas */
+#mensagem, #dicas, #tentativas {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+/* Input do palpite */
+input[type="number"] {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Botão Chutar */
+button {
+    padding: 10px 20px;
+    background-color: #ffeb3b;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #fdd835;
+    transform: scale(1.05);
+}
+
+/* Dicas e resultado */
+#dicas {
+    font-weight: bold;
+    color: #ff9800;
+}
+
+#mensagem {
+    font-size: 1.1rem;
+}
+
+#tentativas {
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
